@@ -24,4 +24,4 @@ chmod +x universal-dsp.sh
 ./universal-dsp.sh --status
 
 
-#BadSoundLinux #BadSoundDebian #LinuxAudio #DebianAudio #PipeWire #EasyEffects #AudioFix #LinuxSound #SoundQuality #DSP #AudioDSP #Equalizer #BauerCrossfeed #LinkwitzRiley #TruePeak #HiFiLinux #AudiophileLinux #OpenSourceAudio #DebianTrixie #LinuxDesktop #BangAndOlufsen
+#BadSoundLinux #BadSoundDebian #LinuxAudio #DebianAudio #PipeWire #EasyEffects #AudioFix #LinuxSound #SoundQuality #DSP #AudioDSP #Equalizer #BauerCrossfeed #LinkwitzRiley #TruePeak #HiFiLinux #AudiophileLinux #OpenSourceAudio #DebianTrixie #LinuxDesktop
