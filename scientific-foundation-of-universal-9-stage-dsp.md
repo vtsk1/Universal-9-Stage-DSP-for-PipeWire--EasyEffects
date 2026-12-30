@@ -1,8 +1,6 @@
 # Scientific Foundation
 
 > **Universal 9-Stage DSP for PipeWire / EasyEffects**\
-> **Commissioned by:** `dev@vtsk.dev`\
-> **Concept & task definition:** Volodymyr Voitsitskyi\
 > **Created with Google AI Ultra:** https://ai.dev/ultra
 
 This document outlines the theoretical, mathematical, and psychoacoustic foundations underlying the audio processing pipeline implemented in `universal-dsp.sh`. Every stage in the signal chain relies on decades of peer-reviewed research in acoustics, digital signal processing (DSP), and human auditory perception.
